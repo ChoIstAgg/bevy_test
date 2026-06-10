@@ -1,0 +1,12 @@
+/workspace/project/nbs/target/debug/deps/bevy_utils-ff9c0368b54e272b.d: /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/lib.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/debug_info.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/default.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/once.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/map.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/parallel_queue.rs
+
+/workspace/project/nbs/target/debug/deps/libbevy_utils-ff9c0368b54e272b.rlib: /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/lib.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/debug_info.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/default.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/once.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/map.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/parallel_queue.rs
+
+/workspace/project/nbs/target/debug/deps/libbevy_utils-ff9c0368b54e272b.rmeta: /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/lib.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/debug_info.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/default.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/once.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/map.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/parallel_queue.rs
+
+/srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/lib.rs:
+/srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/debug_info.rs:
+/srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/default.rs:
+/srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/once.rs:
+/srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/map.rs:
+/srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_utils-0.18.1/src/parallel_queue.rs:

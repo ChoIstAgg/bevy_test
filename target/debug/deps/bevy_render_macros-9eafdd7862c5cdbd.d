@@ -1,0 +1,9 @@
+/workspace/project/nbs/target/debug/deps/bevy_render_macros-9eafdd7862c5cdbd.d: /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/lib.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/as_bind_group.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/extract_component.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/extract_resource.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/specializer.rs
+
+/workspace/project/nbs/target/debug/deps/libbevy_render_macros-9eafdd7862c5cdbd.so: /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/lib.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/as_bind_group.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/extract_component.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/extract_resource.rs /srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/specializer.rs
+
+/srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/lib.rs:
+/srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/as_bind_group.rs:
+/srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/extract_component.rs:
+/srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/extract_resource.rs:
+/srv/http/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_render_macros-0.18.1/src/specializer.rs:

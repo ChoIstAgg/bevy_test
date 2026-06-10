@@ -1,0 +1,1 @@
+{"rustc":7458672600737419911,"features":"[\"std\"]","declared_features":"[\"default\", \"std\"]","target":3325569089069378502,"profile":15657897354478470176,"path":537979906009458758,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"debug/.fingerprint/atomicow-9c2ee11da3726641/dep-lib-atomicow","checksum":false}}],"rustflags":[],"config":8247474407144887393,"compile_kind":0}
